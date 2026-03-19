@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+:root {
+  --nav-text-color: #585858;
+  --greet-text-color: #c4c7c5;
+  --gradient-color-1: #4b90ff;
+  --gradient-color-2: #ff5546;
+  --card-bg-color: #f0f4f9;
+  --card-bg-hover-color: #dfe4ea;
+  --white-color: #fff;
+  --hr-bg-color: #f6f7f8;
+  --hr-gradient: #9ed7ff;
+  --recent-entry-color: #282828;
+  --recent-entry-hover-color: #e2e6eb;
+  --dark-bg-color: rgb(19, 19, 20);
+  --dark-card-color: #303234;
+  --dark-bg-hover-color: rgb(105, 109, 113);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  animation: fadeIn 1.5s;
+
+  & .error {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    & button {
+      font-size: 3rem;
+      font-weight: 500;
+      cursor: pointer;
+      border: none;
+      outline: none;
+      background: -webkit-linear-gradient(16deg, var(--gradient-color-1), var(--gradient-color-2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+}
+
+
+
+@media (width<=512px) {
+  .error {
+    & img {
+      width: 40rem;
+    }
+  }
+}
+
+@media (width<=425px) {
+  .error {
+    & img {
+      width: 30rem;
+    }
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}

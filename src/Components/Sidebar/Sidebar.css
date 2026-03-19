@@ -1,0 +1,149 @@
+.sidebar {
+  min-height: 100vh;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--card-bg-color);
+  padding: 2.5rem 1.5rem;
+
+  & .top {
+    & .menu {
+      display: block;
+      margin-left: 1rem;
+      cursor: pointer;
+      font-size: 2.5rem;
+      color: var(--recent-entry-color);
+    }
+
+    & .new-chat {
+      margin-top: 5rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 1rem 1rem;
+      background: transparent;
+      border-radius: 5rem;
+      font-size: 2rem;
+      cursor: pointer;
+      color: var(--recent-entry-color);
+
+      & .add {
+        font-size: 2rem;
+      }
+
+      &:hover {
+        background-color: var(--recent-entry-hover-color);
+      }
+    }
+
+    & .recent {
+      display: flex;
+      flex-direction: column;
+      animation: fadeIn 1.5s;
+      font-size: 1.6rem;
+
+      & .recent-title {
+        margin-top: 4rem;
+        margin-bottom: 1rem;
+        font-size: 1.8rem;
+      }
+
+      & .recent-entry {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem;
+        padding-right: 4rem;
+        border-radius: 5rem;
+        cursor: pointer;
+        color: var(--recent-entry-color);
+
+        & .chat {
+          font-size: 2rem;
+        }
+
+        &:hover {
+          background-color: var(--recent-entry-hover-color);
+        }
+      }
+    }
+  }
+
+  & .bottom {
+    display: flex;
+    flex-direction: column;
+    font-size: 1.6rem;
+
+    & .recent-entry {
+      display: flex;
+      align-items: start;
+      gap: 1rem;
+      padding: 1rem;
+      padding-right: 4rem;
+      border-radius: 5rem;
+      cursor: pointer;
+      color: var(--recent-entry-color);
+
+      &:hover {
+        background-color: var(--recent-entry-hover-color);
+      }
+    }
+
+    & .bottom-item {
+      padding-right: 1rem;
+      cursor: pointer;
+
+      & .icon {
+        font-size: 2rem;
+      }
+    }
+  }
+}
+
+.bgdark {
+  background-color: var(--dark-card-color);
+
+  & .top {
+    & .menu {
+      color: var(--white-color);
+    }
+
+    & .new-chat {
+      color: var(--white-color);
+
+      &:hover {
+        background-color: var(--dark-bg-hover-color);
+      }
+    }
+
+    & .recent {
+      & .recent-title {
+        color: var(--white-color);
+      }
+
+      & .recent-entry {
+        color: var(--white-color);
+
+        &:hover {
+          background-color: var(--dark-bg-hover-color);
+        }
+      }
+    }
+  }
+
+  & .bottom {
+    & .recent-entry {
+      color: var(--white-color);
+
+      &:hover {
+        background-color: var(--dark-bg-hover-color);
+      }
+    }
+  }
+}
+
+@media (width<=600px) {
+  .sidebar {
+    display: none;
+  }
+}
